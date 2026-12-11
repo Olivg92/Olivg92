@@ -1,8 +1,5 @@
 <a href="https://oguandalini.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" width="100%" alt="Olivier Guandalini, DevOps and SRE engineer: I keep critical services running, and turn the infrastructure behind them into code. More than 400 Linux servers in production, a Kubernetes cluster created as code in about 15 minutes, and a flagship project, platform-eks-gitops.">
-  </picture>
+  <img src="assets/banner.webp" width="100%" alt="Olivier Guandalini, DevOps and SRE engineer, over a blurred aisle of a server room: Terraform, AWS, Kubernetes, Vault, Argo CD. I keep critical services running, and turn the infrastructure behind them into code. Watch the film, one minute.">
 </a>
 
 <p align="center">
@@ -28,9 +25,9 @@ Terraform to GitOps, SLOs and runbooks.
       <p><a href="https://oguandalini.com/platform-eks-gitops/">Guided tour, in 18 steps</a> · <a href="https://github.com/Olivg92/platform-eks-gitops">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://oguandalini.com/"><img src="assets/portfolio-site.jpg" alt="The home page of oguandalini.com"></a>
+      <a href="https://oguandalini.com/"><img src="assets/portfolio-site.jpg" alt="The home page of oguandalini.com: the name over a blurred aisle of a server room, and a button to watch the film"></a>
       <h3><a href="https://github.com/Olivg92/portfolio-site">portfolio-site</a></h3>
-      <p>My portfolio site, in English and French: static pages checked on every pull request (links, types, Lighthouse), then deployed to GitHub Pages.</p>
+      <p>My portfolio site, in English and French, opening on a one-minute film: static pages checked on every pull request (links, types, Lighthouse), then deployed to GitHub Pages.</p>
       <p><a href="https://oguandalini.com/">Visit the site</a> · <a href="https://github.com/Olivg92/portfolio-site">Code</a></p>
     </td>
   </tr>
